@@ -1,12 +1,14 @@
 Welcome to the mylisp_interpreter wiki!
 # Arguments
-0 prompt mode
-1 interpreter mode
-2 compiler mode
+|args.length|mode|
+|:-:|:-:|
+|0|prompt|
+|1|interpreter|
+|2|compiler|
 # Options
 unsupported
--`-d --dump`
--`-e --error`
--`-j --json`
--`-l --log`
--`-w --warning`
+- `-d --dump`
+- `-e --error`
+- `-j --json`
+- `-l --log`
+- `-w --warning`
